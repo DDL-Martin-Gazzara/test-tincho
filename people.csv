@@ -1,0 +1,4 @@
+Name,Age,Email,Member,Score,Birthday
+Alice,30,alice@example.com,True,88.5,1990-05-01
+Bob,25,bob@example.com,False,70.5,1985-11-23
+Carol,28,carol@example.com,True,92.0,1992-07-15
